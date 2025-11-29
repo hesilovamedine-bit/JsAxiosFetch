@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>Suppliers CRUD</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="p-4">
+<div class="container">
+
+    <h2 class="mb-3">Yeni Supplier əlavə et</h2>
+
+    <form id="dataForm" class="mb-5">
+        <div class="mb-3">
+            <label class="form-label">Company Name</label>
+            <input id="nameInput" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Contact Name</label>
+            <input id="descInput" class="form-control" required>
+        </div>
+
+        <button class="btn btn-primary" type="submit">Əlavə et</button>
+    </form>
+
+    <h3 class="mb-3">Supplier List</h3>
+
+    <div id="cardContainer" class="row g-4"></div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>
